@@ -1,7 +1,6 @@
 # system-prompt-leak-detector
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-system-prompt-leak-detector)](https://pypi.org/project/trysac-system-prompt-leak-detector/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-system-prompt-leak-detector)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u261-system-prompt-leak-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u261-system-prompt-leak-detector/actions/workflows/ci.yml)
 
 Detect system prompt leakage in LLM outputs: canary tokens, verbatim word n-gram overlap and base64-encoded copies, with a score, signals and an event hook that never sees the text.
@@ -12,10 +11,12 @@ Prompts that encode product logic, tone rules or tool instructions leak when use
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-system-prompt-leak-detector
+pip install "git+https://github.com/Trysac/u261-system-prompt-leak-detector"
 # or
-uv add trysac-system-prompt-leak-detector
+uv add "git+https://github.com/Trysac/u261-system-prompt-leak-detector"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
